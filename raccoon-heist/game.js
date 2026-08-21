@@ -74,7 +74,7 @@ function init() {
 function createGround() {
     const groundGeometry = new THREE.PlaneGeometry(100, 100);
     const groundMaterial = new THREE.MeshStandardMaterial({ 
-        color: 0x3a5f0b,
+        color: 0x4caf50,
         roughness: 0.8
     });
     const ground = new THREE.Mesh(groundGeometry, groundMaterial);
@@ -85,7 +85,7 @@ function createGround() {
     // Add some grass details
     for (let i = 0; i < 200; i++) {
         const grassGeo = new THREE.ConeGeometry(0.1, 0.3, 4);
-        const grassMat = new THREE.MeshStandardMaterial({ color: 0x2d4a07 });
+        const grassMat = new THREE.MeshStandardMaterial({ color: 0x66bb6a });
         const grass = new THREE.Mesh(grassGeo, grassMat);
         grass.position.set(
             (Math.random() - 0.5) * 90,
