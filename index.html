@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Minesweeper</h1>
+        <div class="game-info">
+            <div class="info-box">
+                <span>Mines: </span>
+                <span id="mine-count">10</span>
+            </div>
+            <div class="info-box">
+                <span>Flags: </span>
+                <span id="flag-count">0</span>
+            </div>
+            <div class="info-box">
+                <span>Status: </span>
+                <span id="game-status">Playing</span>
+            </div>
+        </div>
+        <div id="board"></div>
+        <button id="new-game-btn">New Game</button>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
